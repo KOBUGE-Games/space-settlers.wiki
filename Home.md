@@ -1,6 +1,10 @@
 # Space Settlers
 An awesome colonization board-game in space.
 
+Official rule files from "Starfarers of Catan" can be found on [this official page](http://www.catan.com/service/game-rules). Here the one-click download files (will start the download instantly!):
+- [Game Rules](http://www.catan.com/files/downloads/elasund_rules.pdf)
+- [Almanac (additinal infos)](http://www.catan.com/files/downloads/starfarers_24p_almanac_v4-0.pdf)
+
 ## Table of Contents
 1. [Main goal](#main-goal)
 2. [Box content](#box-content)
@@ -27,7 +31,7 @@ An awesome colonization board-game in space.
 - 32 activity cards, causing all kind of unforeseen outcomes
 
 ## Board
-![board_image](/images/board.jpeg)
+![board_image](images/board.jpeg)
 - The board is rectangular shaped and consists of a hexagonal grid.
 - On one short edge of the board are the starting planets, marked with alpha, beta, gamma, delta.
 - There are equally distributed planet-groups all over the map. They always consist of different colored planets, each of them having one of the three different color tags (red, blue, yellow)
@@ -41,7 +45,7 @@ An awesome colonization board-game in space.
 - If black got rolled, this instantly activates the [action cards](#action-cards). The other rolled color is obsolete then. After the action card is finished, the standard speed is 3 + jet propulsion amount. (as shown on the [overview card](#overview-card))
 
 ## Overview card
-![overview_image](/images/overview_card.jpeg)
+![overview_image](images/overview_card.jpeg)
 - The overview card sums up all important information while gaming.
 - Left edge shows all steps per turn:
     * Roll the 2 resource dices and give all resources to all players accordingly
@@ -75,7 +79,7 @@ An awesome colonization board-game in space.
 - As soon as the number 7 gets rolled, players who (its the most likely number in the gaussian distribution when rolling with 2 dices)
 
 ## Trade cards
-![tradecards image](/images/economy_cards.jpeg)
+![tradecards image](images/economy_cards.jpeg)
 - Trade cards are gained at the [trade stations](#trade-station).
 - Once a player gained such a card, its ability is active for the remaining game and it cannot be lost or traded.
 - There are 4 different trade stations: brown, green, red, blue.
