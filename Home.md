@@ -113,7 +113,7 @@ Official rule files from "Starfarers of Catan" can be found on [this official pa
 
 ## Action cards
 - There are 32 different action cards.
-- Detailed info can be found on the [separate page](Action_cards.md).
+- Detailed info can be found on the [separate page](Action_cards).
 
 ## Glory medal
 - 2x of them count as 1 winpoint.
