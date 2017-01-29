@@ -10,6 +10,11 @@ Official rule files from "Starfarers of Catan" can be found on [this official pa
 2. [Box content](#box-content)
 3. [Board](#board)
 4. [Mothership](#mothership)
+5. [Overview card](#overview-card)
+6. [Resources](#resources)
+7. [Trade cards](#trade-cards)
+8. [Action cards](#action-cards)
+9. [Glory medals](#glory-medal)
 
 ## Main goal
 - Each player tries to be the first to gain 15 winpoints.
@@ -107,7 +112,12 @@ Official rule files from "Starfarers of Catan" can be found on [this official pa
     * If there is a round where you get no resources from your colonies, you can take one resource of your choice from the stock. This doesn't applies to rounds where the 7 got rolled.
 
 ## Action cards
-- comming soon
+- There are 32 different action cards.
+- Detailed info can be found on the [separate page](Action_cards.md).
 
 ## Glory medal
-- comming soon
+- 2x of them count as 1 winpoint.
+- They are usually gained through action cards.
+- You can also loose them through action cards.
+
+**FOR MORE INFORMATION, PLEASE SEE THE [OFFICIAL MANUAL](#space-settlers)**
