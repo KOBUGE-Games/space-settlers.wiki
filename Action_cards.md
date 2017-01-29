@@ -22,12 +22,6 @@ Some often recuring phrases that might be confusing are explained here.
 
     You have 3 ships, each of them having one other number tag (1, 2 or 3). Your first ship is always the one with the lowest number tag on it. E.g. you only have ship 3 on the board, then this is the *first ship*. E.g. you have ship 2 and 3 out, ship 2 is the *first ship*. E.g. you have ship 1 and 3 out, ship 1 is the *first ship*. Got it? :P
 
-- 1:
-    * **No:**
-    * **Yes:**
-        - **No:**
-        - **Yes:**
-
 ## Emergency call
 3 cards of this type exist.
 
