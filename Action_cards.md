@@ -1,4 +1,4 @@
-[*back to main page*](Home.md)
+[*back to main page*](Home)
 # Action cards
 Because there are 32 different action cards, they deserve an own page. :)
 
@@ -81,4 +81,4 @@ All start with the same initial question:
     * **New encounters:** Shuffle all action cards. Then, draw a new action card.
 
 ## Original images
-[[images/action_cards.jpeg]]
+[[images/action_cards.jpg]]
