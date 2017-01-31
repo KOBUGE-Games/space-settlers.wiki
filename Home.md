@@ -9,12 +9,13 @@ Official rule files from "Starfarers of Catan" can be found on [this official pa
 1. [Main goal](#main-goal)
 2. [Box content](#box-content)
 3. [Board](#board)
-4. [Mothership](#mothership)
-5. [Overview card](#overview-card)
-6. [Resources](#resources)
-7. [Trade cards](#trade-cards)
-8. [Action cards](#action-cards)
-9. [Glory medals](#glory-medal)
+4. [Planet tags](#planet-tags)
+5. [Mothership](#mothership)
+6. [Overview card](#overview-card)
+7. [Resources](#resources)
+8. [Trade cards](#trade-cards)
+9. [Action cards](#action-cards)
+10. [Glory medals](#glory-medal)
 
 ## Main goal
 - Each player tries to be the first to gain 15 winpoints.
@@ -41,6 +42,29 @@ Official rule files from "Starfarers of Catan" can be found on [this official pa
 - On one short edge of the board are the starting planets, marked with alpha, beta, gamma, delta.
 - There are equally distributed planet-groups all over the map. They always consist of different colored planets, each of them having one of the three different color tags (red, blue, yellow)
 - On the edges (middle and opposite short edge) there are 4 different trade harbors. They all have 5 docking stations, numbered from 1 to 5. Also, they each hold 5 different [trade cards](#trade-cards).
+
+## Planet tags
+[[images/plates_front.jpg]]
+[[images/plates_back.jpg]]
+- The planet tags are small chips that have one number between 2 and 12 (excluding 7) on one side and  with a colored dot on the other side (fitting to the planet color tags: red, blue, yellow).
+- They are placed with the number down and the color dot up on the board on every planet, according to their color. This means, a yellow planet tag goes randomly on any yellow marked planet.
+- A player arriving with his colony ship on a colony building spot, can look at the hidden numbers without letting the others know. If SHE decides to build a colony there, SHE must reveal the numbers for the remaining game.
+- There are exact same amount of colored tags and planets, so no colored tags will remain after the board is built up.
+- Among the red tags, there are some special numbers with images on it, as you can see on the pictures above:
+    * *Trade rings with number 3 or 4:* You can only build a colony at this spot if you have 3 or 4 trade rings addons on your mothership. If you build a colony here, remove this tag and place a random colorless tag instead. The player keeps the removed special tag and gains one winpoint for revealing it.
+    * *cannon with number 4, 5 or 7:* You can only build a colony at this spot if you have 4, 5 or 7 trade rings addons on your mothership. If you build a colony here, remove this tag and place a random colorless tag instead. The player keeps the removed special tag and gains one winpoint for revealing it.
+- 5 colorless tags exist, which are exclusively used for replacing the special red tags as explained above.
+- 12 greek letter tags exist. They are placed accordingly on the start planets. Among the specific letters (e.g. alpha, beta,...) there is no special order. So the 3 alpha tags are placed only on alpha planets, but in random order. (In the real game, you place them with numbers down first, then when all are placed turn them up side down immediately to get random order)
+- The reason why 6 and 8 are written in red is just to emphasize that these numbers are the most likely to be rolled, since you roll with 2 dices and 7 (the actually most likely number) is reserved for the [7-card rule](#7-card-rule).
+
+- **alpha:** 4, 8, 11
+- **beta:** 8, 10, 12
+- **gamma:** 3, 5, 6
+- **delta:** 2, 6, 9
+- **red:** 4-cannon, 5-cannon, 7-cannon, 3-trade ring, 4-trade ring, 10, 10
+- **yellow:** 2, 5, 5, 6, 8, 9, 9
+- **blue:** 3, 3, 4, 4, 11, 11, 12
+- **white:** 2, 3, 4, 10, 11
 
 ## Mothership
 - The mothership is used to attach the extensions to it (cannons, jet propulsions, trade rings). This should be done in a simple GUI in the game.
